@@ -11,12 +11,6 @@
   },
   "missed": [
     {
-      "date": "2026-11-23",
-      "time": "07:00",
-      "plan": "workDay",
-      "noticedAt": "2026-11-23T12:38:50.641Z"
-    },
-    {
       "date": "2026-11-24",
       "time": "07:00",
       "plan": "workDay",
@@ -129,6 +123,12 @@
       "time": "07:00",
       "plan": "workDay",
       "noticedAt": "2026-12-01T11:02:46.797Z"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "07:00",
+      "plan": "workDay",
+      "noticedAt": "2026-12-02T08:48:58.774Z"
     }
   ]
 }
